@@ -1,73 +1,252 @@
-# Welcome to your Lovable project
+# ⚡ SPARK — Social Portfolio & Developer Discovery Platform
 
-## Project info
+### Your Identity. Your Work. Your Community.
 
-**URL**: https://lovable.dev/projects/3fc2b460-694e-4213-904d-ff75e1fd75dd
+<p align="center">
+  <b>A unified platform for developers and creators to build portfolios, showcase projects, discover talent, and connect with the community.</b>
+</p>
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## 🌐 Overview
 
-**Use Lovable**
+**SPARK** is a social portfolio and developer-discovery platform designed to help developers and creators establish their professional identity online.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/3fc2b460-694e-4213-904d-ff75e1fd75dd) and start prompting.
+Unlike traditional static portfolio websites, SPARK combines portfolio creation, professional showcasing, developer discovery, and community interaction into one platform.
 
-Changes made via Lovable will be committed automatically to this repo.
+Users can create personalized portfolios, showcase their technical skills and projects, share their profiles through unique usernames, and explore the work of other developers.
 
-**Use your preferred IDE**
+The platform aims to make professional portfolios more accessible, discoverable, and interactive.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 🎯 Vision
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Build a connected ecosystem where every developer can establish a digital identity, demonstrate their capabilities, and become part of a growing professional community.
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## ✨ Core Features
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### 👤 1. Personalized Developer Profiles
 
-# Step 3: Install the necessary dependencies.
-npm i
+Every registered user gets a dedicated professional profile.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+- Unique usernames and shareable profile identities.
+- Personal information and professional introduction.
+- Customizable portfolio sections.
+- Public and private visibility controls.
+- Dedicated portfolio URL.
+
+### 🚀 2. Portfolio Hub
+
+A centralized space to showcase professional achievements and technical capabilities.
+
+| Section | Description |
+|---|---|
+| Projects | Showcase development projects with descriptions and GitHub links |
+| Experience | Display internships and professional experience |
+| Education | Academic qualifications and achievements |
+| Skills | Highlight technical and professional skills |
+| Certificates | Showcase certifications and accomplishments |
+
+### 🔍 3. Explore — Discover Developers
+
+Explore is the community discovery space where users can browse public portfolios.
+
+- Discover developers and creators.
+- Explore publicly available profiles.
+- Browse professional portfolios.
+- Find interesting projects and technical skills.
+
+### 🔎 4. Search & OPV (Other Person's View)
+
+Know someone's username? Search for them directly.
+
+SPARK provides a profile-search experience that allows users to find other members and view their portfolios through their dedicated Other Person's View (OPV).
+
+### ✏️ 5. Portfolio Editor
+
+Users can manage and personalize their professional profiles.
+
+- Create, edit and delete portfolio entries.
+- Manage projects, skills and experience.
+- Upload and manage portfolio images.
+- Live portfolio preview.
+- Organize and update profile content.
+
+### 🔐 6. Privacy & Access Control
+
+SPARK provides visibility controls for managing professional identity.
+
+- Public profiles can appear in Explore.
+- Private profiles are accessible through direct profile links, subject to access rules.
+- Guest users can browse available public content.
+- Authenticated users can manage their own portfolios.
+
+### 💬 7. Community & Interaction
+
+SPARK is designed to extend beyond static portfolio presentation.
+
+The platform's community direction includes profile interaction, connecting with other developers, and sharing professional work.
+
+---
+
+## 🧭 Platform Experience
+
+### Guest Mode
+
+Visitors can explore SPARK without creating an account.
+
+Guest capabilities:
+- Browse public developer profiles.
+- Explore the community.
+- Search for usernames.
+- View portfolio information.
+
+Guest limitations:
+- Cannot create or edit portfolios.
+- Cannot access authenticated messaging features.
+- Cannot save personal preferences or progress.
+
+### Registered User Mode
+
+Authenticated users can:
+- Create and manage their portfolios.
+- Customize their professional identity.
+- Add projects and achievements.
+- Control profile visibility.
+- Explore and discover other developers.
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend user interface |
+| TypeScript | Type-safe application development |
+| Tailwind CSS | Responsive styling and design system |
+| Supabase Auth | Authentication |
+| Supabase PostgreSQL | Database and persistent storage |
+| Supabase RLS | Row-level data access control |
+
+---
+
+## 🏛️ Application Architecture
+
+```mermaid
+flowchart TD
+    A["SPARK Platform"] --> B["Frontend - React + TypeScript"]
+    B --> C["Tailwind CSS UI"]
+    B --> D["Authentication"]
+    B --> E["Portfolio Management"]
+    B --> F["Explore & Search"]
+    B --> G["Profile Viewer / OPV"]
+
+    D --> H["Supabase Auth"]
+    E --> I["Supabase PostgreSQL"]
+    F --> I
+    G --> I
+
+    I --> J["Row Level Security"]
+    J --> K["Controlled Data Access"]
+
+    style A fill:#e87932,color:#111
+    style B fill:#263449,color:#fff
+    style H fill:#176b45,color:#fff
+    style I fill:#176b45,color:#fff
+    style J fill:#514078,color:#fff
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🎨 Design Philosophy
 
-**Use GitHub Codespaces**
+SPARK follows a modern, technology-oriented visual identity.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Design principles:
+- Dark-themed interface.
+- Orange and glowing accent elements.
+- Modern typography and clean layouts.
+- Responsive design.
+- Interactive portfolio components.
+- Focus on visual hierarchy and usability.
 
-## What technologies are used for this project?
+The goal is to create a distinctive environment that feels like a developer community rather than a conventional resume website.
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 🚀 Product Roadmap
 
-## How can I deploy this project?
+SPARK is envisioned as an evolving platform.
 
-Simply open [Lovable](https://lovable.dev/projects/3fc2b460-694e-4213-904d-ff75e1fd75dd) and click on Share -> Publish.
+### Phase 1 — Portfolio Foundation
+- [x] Developer profile concept.
+- [x] Portfolio sections.
+- [x] React and TypeScript frontend.
+- [x] Supabase backend integration.
+- [x] Guest browsing experience.
 
-## Can I connect a custom domain to my Lovable project?
+### Phase 2 — Discovery Ecosystem
+- [x] Explore experience.
+- [x] Username-based profile discovery.
+- [x] Public/private visibility concept.
+- [x] Other Person's View (OPV).
 
-Yes, you can!
+### Phase 3 — Portfolio Enhancement
+- [x] Portfolio editing experience.
+- [x] Project and skills management.
+- [x] Portfolio customization.
+- [ ] Enhanced profile presentation.
+- [ ] Advanced portfolio analytics.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+### Phase 4 — Community Expansion
+- [ ] Enhanced developer networking.
+- [ ] Profile engagement features.
+- [ ] Advanced search and filtering.
+- [ ] Community-driven project discovery.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+### Phase 5 — Intelligent Portfolio Ecosystem
+- [ ] AI-assisted portfolio generation.
+- [ ] AI-powered project description enhancement.
+- [ ] Intelligent skill recommendations.
+- [ ] GitHub activity integration.
+- [ ] Personalized developer discovery.
+
+*Roadmap checkboxes represent development milestones and should be updated against the current codebase before being treated as release claims.*
+
+---
+
+## 💡 Future Possibilities
+
+SPARK has the potential to evolve into a broader professional ecosystem.
+
+Some longer-term possibilities include:
+
+- **AI Portfolio Assistant:** Generate and improve portfolio content.
+- **GitHub Intelligence:** Automatically showcase repositories and development activity.
+- **Developer Matching:** Discover people based on technologies, skills and interests.
+- **Project Collaboration:** Find developers interested in building together.
+- **Skill Visualization:** Interactive visual representations of technical capabilities.
+- **Professional Analytics:** Understand profile visits and portfolio engagement.
+
+---
+
+## 👨‍💻 Project Information
+
+**Project:** SPARK
+
+**Category:** Social Portfolio Platform / Developer Discovery
+
+**Frontend:** React, TypeScript, Tailwind CSS
+
+**Backend:** Supabase
+
+**Developer:** Vishnu Vardhan
+
+---
+
+<p align="center">
+  <b>SPARK — Where Developers Build Their Identity.</b>
+  <br/>
+  <i>Show your work. Discover talent. Build connections.</i>
+</p>
